@@ -3,7 +3,7 @@
 	"name": "ai.doad/tiktok-ads",
 	"title": "doad: TikTok Ads & Google Ads",
 	"description": "TikTok Ads and Google Ads for AI agents: brief, media plan, campaign launch and metrics.",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"websiteUrl": "https://doad.ai/agents",
 	"repository": {
 		"url": "https://github.com/vibexsoft/doad-mcp",
@@ -23,8 +23,8 @@
 			"headers": [
 				{
 					"name": "X-API-Key",
-					"description": "doad API key (lt_...): sign in at https://doad.ai, then Settings → API keys.",
-					"isRequired": true,
+					"description": "Optional doad API key (lt_...) for clients without MCP sign-in: sign in at https://doad.ai, then Settings → API keys & apps. Clients with MCP sign-in (OAuth) need no key.",
+					"isRequired": false,
 					"isSecret": true
 				}
 			]
